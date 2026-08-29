@@ -32,6 +32,8 @@ Espaço para a divulgação de vagas em empresas que utilizem NestJS na sua stac
 
 [Ver vagas disponíveis](https://github.com/NestBR/vagas/issues)
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/NestBR/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ## 📌 Cadastrar uma vaga
 
 [Abra uma **issue**](https://github.com/backend-br/vagas/issues/new/choose) e, no titulo desta _issue_, coloque o nome da cidade entre colchetes seguido do nome da vaga e nome da empresa.
